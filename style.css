@@ -1,0 +1,568 @@
+*{
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+}
+html{
+   scroll-behavior: smooth;
+}
+.container{
+   overflow: hidden;
+   width: 100vw;
+}
+body{
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   color: #2b2525;
+   width: 100vw;
+   font-size: 14px;
+   font-family: "Poppins", sans-serif;
+   font-weight: 400;
+   font-style: normal;
+}
+section{
+   padding: 100px 120px;
+}
+ul{
+   list-style-type: none;
+}
+a{
+   text-decoration: none;
+}
+p{
+   line-height: 1.6;
+   opacity: .8;
+   font-size: 18px;
+}
+h2{
+   font-weight: 600;
+   font-size: 48px;
+   color: hsl(240, 100%, 12%);
+}
+h3{
+   font-weight: 500;
+   font-size: 32px;
+   color: hsl(240, 100%, 12%);
+}
+h4{
+   font-weight: 450;
+   font-size: 24px;
+   white-space: nowrap;
+   opacity: .8;
+}
+
+/* HEADER */
+.header{
+   background: rgba(0, 0, 0, 0.7);
+   position: fixed;
+   inset: 0 0 auto;
+   width: 100vw;
+   padding: 8px 120px;
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   gap: 40px;
+   color: white;
+   z-index: 10;
+}
+.header .nav{
+   display: flex;
+   gap: 20px
+}
+.header .nav a{
+   color: white;
+   cursor: pointer;
+}
+
+.header .nav a:hover{
+   scale: 1.15;
+   text-decoration: underline 2px solid yellow;
+   text-underline-offset: 8px;
+   color: yellow;
+}
+.header .nav a:active{
+   color: transparent;
+}
+.logo a{
+   color: yellow;
+   cursor: default
+}
+
+/* HERO */
+.hero{
+   color: white;
+   min-height: 100vh;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+   text-align: center;
+   gap: 80px;
+   background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url(images/hero.png) center/cover no-repeat;
+}
+.hero h1{
+   font-weight: 600;
+   font-size: 70px;
+   line-height: .9;
+}
+.hero p{
+   font-size: 20px;
+}
+.hero-btns {
+   display: flex;
+   gap: 8px;
+}
+.hero-btns button{
+   padding: 16px 20px;
+   border: 1px solid yellow;
+   border-radius: 10px;
+}
+.hero-btns .primary{
+   background: yellow;
+}
+.hero-btns .primary:hover{
+   background: transparent;
+   color: white;
+   transform: translateY(-4px)
+}
+.hero-btns .secondary{
+   background: transparent;
+   color: white;
+}
+.hero-btns .secondary:hover{
+   transform: translateY(-4px)
+}
+/* ABOUT */
+.about{
+   background: hsl(60, 100%, 95%);
+   display: flex;
+   gap: 60px;
+   padding-inline: 200px;
+   align-self: center;
+}
+.intro{
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   gap: 20px;
+   flex: 1.5;
+}
+.mission-vision{
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   gap: 20px;
+   flex: 1;
+}
+.mission, .vision{
+   display: flex;
+   flex-direction: column;
+   gap: 8px;
+   background: white;
+   padding: 20px;
+   border-radius: 10px;
+   border: 1px solid yellow;
+}
+/* .mission h3, .vision h3{
+   color: hsl(240, 100%, 10%)
+} */
+/* ACADEMICS */
+.academics{
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   gap: 40px;
+}
+.academics-header{
+   align-self: center;
+   text-align: center;
+}
+.academics .classes{
+   display: flex;
+   justify-content: center;
+   gap: 16px;
+}
+.academics .classes li{
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   border: 1px solid hsl(240, 100%, 30%);
+   border-radius: 10px;
+   padding: 20px;
+   width: 24%;
+   gap: 20px;
+   background: hsl(60, 100%, 95%);
+}
+.academics .classes li img{
+   width: 100%
+}
+.academics .classes li:hover{
+   border: none;
+   transform: translateY(-6px);
+   box-shadow: 3px 4px 10px hsl(0, 0%, 70%);
+}
+/* GALLERY */
+.gallery{
+   display: flex;
+   flex-direction: column;
+   gap: 40px;
+   background: hsl(0, 0%, 90%);
+}
+.gallery-header{
+   text-align: center;
+}
+.gallery-main{
+   display: flex;
+   flex-direction: column;
+   gap: 20px;
+}
+.gallery-main div{
+   display: flex;
+   gap: 20px;
+}
+.img-container{
+   flex: 1 1 25%;
+   aspect-ratio: 1 / 1;
+}
+.gallery .gallery-main img{
+   width: 100%;
+   height: 100%;
+}
+
+
+/* CONTACT */
+.contact{
+   display: flex;
+   flex-direction: column;
+   gap: 40px;
+}
+.contact-header{
+   display: flex;
+   flex-direction: column;
+   gap: 8px;
+}
+.contact-header ul{
+   display: flex;
+   flex-direction: column;
+   gap: 8px;
+}
+.contact-header ul li{
+   gap: 8px;
+   display: flex;
+   align-items: center;
+}
+.contact-header ul li input{
+   border: none;
+   outline: none;
+   font-size: 14px;
+}
+.contact-header ul li img{
+   width: 20px;
+   height: 20px;
+}
+.contact-main{
+   display: flex;
+   justify-content: space-between;
+   gap: 20px;
+}
+.contact-main div{
+   display: flex;
+   flex-direction: column;
+   gap: 20px;
+   flex: 1;
+}
+.contact-main div label{
+   padding-bottom: 4px;
+   border-bottom: 1px solid black;
+   display: flex;
+   gap: 20px;
+   width: 100%;
+}
+.contact-main div label input{
+   flex: 1;
+   outline: none;
+   border: none;
+   /* border-top: 1px solid black; */
+}
+.contact-main textarea{
+   outline: none;
+   border: 1px solid black;
+   padding: 8px 16px;
+   flex: 1.5;
+   resize: none;
+}
+.contact-main div button{
+   align-self: center;
+   padding: 16px 20px;
+   border: none;
+   outline: none;
+   border-radius: 8px;
+   background: hsl(240, 100%, 30%);
+   color: white;
+}
+.contact-main div button:hover{
+   background: transparent;
+   color: black;
+   border: 1px solid black;
+}
+.contact-main div button:active{
+   scale: .95;
+}
+
+
+/* FOOTER */
+.footer{
+   background: hsl(60, 100%, 95%);
+   padding: 100px 120px 8px;
+   display: flex;
+   flex-direction: column;
+   gap: 40px;
+}
+.footer .footer-bottom{
+   text-align: center;
+}
+.footer-top{
+   display: flex;
+   justify-content: center;
+   gap: 40px;
+}
+.footer-top .right, .footer-top .left{
+   display: flex;
+   flex-direction: column;
+   padding-inline: 40px;
+   gap: 24px;
+}
+.footer-top .right a{
+   color: black;
+}
+
+
+
+
+
+
+
+
+
+.gallery-main .row-1 :nth-child(1){
+   position: relative;
+}
+.gallery-main .row-1 :nth-child(2){
+   position: relative;
+}
+.gallery-main .row-1 :nth-child(3){
+   position: relative;
+}
+.gallery-main .row-2 :nth-child(1){
+   position: relative;
+}
+.gallery-main .row-2 :nth-child(2){
+   position: relative;
+}
+.gallery-main .row-2 :nth-child(3){
+   position: relative;
+}
+.gallery-main .row-3 :nth-child(1){
+   position: relative;
+}
+.gallery-main .row-3 :nth-child(2){
+   position: relative;
+}
+.gallery-main .row-3 :nth-child(3){
+   position: relative;
+}
+
+.gallery-main .row-1 :nth-child(1)::after{
+   content: 'Assembly';
+   font-size: 20px;
+   position: absolute;
+   bottom: 0;
+   opacity: 0;
+   left: 50%;
+   width: 100%;
+   height: 0%;
+   transform: translateX(-50%);
+   background: rgba(0, 0, 255, 0.2);
+   color: white;
+   transition: .4s ease;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+.gallery-main .row-1 :nth-child(1):hover::after{
+   opacity: 1;
+   height: 100%;
+}
+.gallery-main .row-1 :nth-child(2)::after{
+   content: 'Classroom Lesson';
+   font-size: 20px;
+   position: absolute;
+   bottom: 0;
+   opacity: 0;
+   left: 50%;
+   width: 100%;
+   height: 0%;
+   transform: translateX(-50%);
+   background: rgba(0, 0, 255, 0.2);
+   color: white;
+   transition: .4s ease;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+.gallery-main .row-1 :nth-child(2):hover::after{
+   opacity: 1;
+   height: 100%;
+}
+.gallery-main .row-1 :nth-child(3)::after{
+   content: 'Games & Sports';
+   font-size: 20px;
+   position: absolute;
+   bottom: 0;
+   opacity: 0;
+   left: 50%;
+   width: 100%;
+   height: 0%;
+   transform: translateX(-50%);
+   background: rgba(0, 0, 255, 0.2);
+   color: white;
+   transition: .4s ease;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+.gallery-main .row-1 :nth-child(3):hover::after{
+   opacity: 1;
+   height: 100%;
+}
+
+.gallery-main .row-2 :nth-child(1)::after{
+   content: 'Out door Practical Lesson';
+   font-size: 20px;
+   position: absolute;
+   bottom: 0;
+   opacity: 0;
+   left: 50%;
+   width: 100%;
+   height: 0%;
+   transform: translateX(-50%);
+   background: rgba(0, 0, 255, 0.2);
+   color: white;
+   transition: .4s ease;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+.gallery-main .row-2 :nth-child(1):hover::after{
+   opacity: 1;
+   height: 100%;
+}
+.gallery-main .row-2 :nth-child(2)::after{
+   content: 'Classroom';
+   font-size: 20px;
+   position: absolute;
+   bottom: 0;
+   opacity: 0;
+   left: 50%;
+   width: 100%;
+   height: 0%;
+   transform: translateX(-50%);
+   background: rgba(0, 0, 255, 0.2);
+   color: white;
+   transition: .4s ease;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+.gallery-main .row-2 :nth-child(2):hover::after{
+   opacity: 1;
+   height: 100%;
+}
+.gallery-main .row-2 :nth-child(3)::after{
+   content: 'Music, Dance & Drama';
+   font-size: 20px;
+   position: absolute;
+   bottom: 0;
+   opacity: 0;
+   left: 50%;
+   width: 100%;
+   height: 0%;
+   transform: translateX(-50%);
+   background: rgba(0, 0, 255, 0.2);
+   color: white;
+   transition: .4s ease;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+.gallery-main .row-2 :nth-child(3):hover::after{
+   opacity: 1;
+   height: 100%;
+}
+
+
+.gallery-main .row-3 :nth-child(1)::after{
+   content: 'Teacher Instruction';
+   font-size: 20px;
+   position: absolute;
+   bottom: 0;
+   opacity: 0;
+   left: 50%;
+   width: 100%;
+   height: 0%;
+   transform: translateX(-50%);
+   background: rgba(0, 0, 255, 0.2);
+   color: white;
+   transition: .4s ease;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+.gallery-main .row-3 :nth-child(1):hover::after{
+   opacity: 1;
+   height: 100%;
+}
+.gallery-main .row-3 :nth-child(2)::after{
+   content: 'Classroom Block';
+   font-size: 20px;
+   position: absolute;
+   bottom: 0;
+   opacity: 0;
+   left: 50%;
+   width: 100%;
+   height: 0%;
+   transform: translateX(-50%);
+   background: rgba(0, 0, 255, 0.2);
+   color: white;
+   transition: .4s ease;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+.gallery-main .row-3 :nth-child(2):hover::after{
+   opacity: 1;
+   height: 100%;
+}
+.gallery-main .row-3 :nth-child(3)::after{
+   content: 'Hostel';
+   font-size: 20px;
+   position: absolute;
+   bottom: 0;
+   opacity: 0;
+   left: 50%;
+   width: 100%;
+   height: 0%;
+   transform: translateX(-50%);
+   background: rgba(0, 0, 255, 0.2);
+   color: white;
+   transition: .4s ease;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+.gallery-main .row-3 :nth-child(3):hover::after{
+   opacity: 1;
+   height: 100%;
+}
+

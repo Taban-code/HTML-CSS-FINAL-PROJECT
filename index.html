@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="style.css">
+   <title>Blue Berry Junior School</title>
+</head>
+<body>
+   <div class="container">
+      <header class="header">
+         <div class="logo"><a href="index.html">BBJS</a></div>
+         <nav class="nav">
+            <a href="#hero">Home</a>
+            <a href="#about">About</a>
+            <a href="#academics">Academics</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+         </nav>
+      </header>
+      <section id='hero' class="hero">
+         <h1>Welcome to Blue Berry Junior School</h1>
+         <h4>Nurturing Young Minds for a Bright Future</h4>
+         <p>At Blue Berry Junior School, we provide a safe, caring, and inspiring environment where every child is encouraged to learn, grow, and succeed. We believe that every child is unique and deserves the best foundation for their future.</p>
+         <div class="hero-btns">
+            <a href="#contact"><button class="primary">Join Us Today</button></a>
+            <a href="#about"><button class="secondary">Learn more</button></a>
+         </div>
+      </section>
+      <section id='about' class="about">
+         <div class="intro">
+            <div class="intro-header">
+               <h2>About Our School</h2>
+            </div>
+            <div class="intro-main">
+               <p>Blue Berry Junior School is a leading primary school dedicated to providing quality education and strong moral values. We focus on developing each child academically, socially, and emotionally in a supportive environment. <br>
+                  Our experienced teachers use modern teaching methods to ensure that every learner understands and enjoys their education journey.
+               </p>
+            </div>
+         </div>
+         <div class="mission-vision">
+            <div class="mission">
+               <h3>Our Mission</h3>
+               <p>To provide quality education that nurtures creativity, discipline, and confidence in every child.</p>
+            </div>
+            <div class="vision">
+               <h3>Our Vision</h3>
+               <p>To be a center of excellence in primary education, shaping responsible and successful future leaders.</p>
+            </div>
+         </div>
+      </section>
+      <section id="academics" class="academics">
+         <div class="academics-header">
+            <h2>Our Academic Programs</h2>
+            <p>We offer a well-structured curriculum designed to meet the needs of young learners at different levels.</p>
+         </div>
+         <ul class="classes">
+            <li>
+               <img src="images/baby.png" alt="">
+               <h3>Baby Class</h3>
+               <p>A fun and interactive environment where children begin their learning journey through play and creativity.</p>
+            </li>
+            <li>
+               <img src="images/middle.png" alt="">
+               <h3>Middle Class</h3>
+               <p>Focus on basic literacy, numeracy, and social skills development.</p>
+            </li>
+            <li>
+               <img src="images/top.png" alt="">
+               <h3>Top Class</h3>
+               <p>Preparing learners for primary education with strong foundational skills.</p>
+            </li>
+            <li>
+               <img src="images/primary.png" alt="">
+               <h3>Primary <br> (P1 - P7)</h3>
+               <p>A comprehensive curriculum that equips learners with knowledge, skills, and values for future success.</p>
+            </li>
+         </ul>
+      </section>
+      <section id="gallery" class="gallery">
+         <div class="gallery-header">
+            <h2>Our School Life</h2>
+            <p>Take a glimpse into the vibrant life at Blue Berry Junior School. From classroom activities to outdoor play and school events, our learners enjoy a balanced and joyful experience.</p>
+         </div>
+         <div class="gallery-main">
+            <div class="row-1">
+               <div class="img-container "><img src="images/assembly.png" alt=""></div>
+               <div class="img-container"><img src="images/classroom.png" alt=""></div>
+               <div class="img-container"><img src="images/games.png" alt=""></div>
+            </div>
+            <div class="row-2">
+               <div class="img-container"><img src="images/garden.png" alt=""></div>
+               <div class="img-container"><img src="images/library.png" alt=""></div>
+               <div class="img-container"><img src="images/mdd.png" alt=""></div>
+            </div>
+            <div class="row-3">
+               <div class="img-container"><img src="images/teacher.png" alt=""></div>
+               <div class="img-container"><img src="images/hero.png" alt=""></div>
+               <div class="img-container"><img src="images/hostel.png" alt=""></div>
+            </div>
+         </div>
+      </section>
+      <section id="contact" class="contact">
+         <div class="contact-header">
+            <h2>Get In Touch</h2>
+            <p>We would love to hear from you! Reach out to us for admissions, inquiries, or visits.</p>
+            <ul>
+               <li>
+                  <img src="images/location.png" alt="">
+                  <label for="location">Location:</label>
+                  <input id="location" type="text" value="Kampala, Uganda" readonly>
+               </li>
+               <li>
+                  <img src="images/phone.png" alt="">
+                  <label for="phone">Phone:</label>
+                  <input id="phone" type="text" value="+256 700 000000" readonly>
+               </li>
+               <li>
+                  <img src="images/email.png" alt="">
+                  <label for="email">Email:</label>
+                  <input id="email" type="text" value="info@blueberryschool.com" readonly>
+               </li>
+            </ul>
+         </div>
+         <form class="contact-main">
+            <div>
+               <label for="name">Full Name
+                  <input type="text" id="name">
+               </label>
+               <label for="name">Email Address
+                  <input type="email" id="email">
+               </label>
+               <button>Send Message</button>
+            </div>
+            <textarea name="message" id="message" rows="8" placeholder="Message"></textarea>
+         </form>
+      </section>
+      <footer class="footer">
+         <div class="footer-top">
+            <div class="left">
+               <p>Blue Berry Junior School is committed to providing quality education and shaping the future of young learners through knowledge, discipline, and creativity.</p>
+            </div>
+            <div class="right">
+               <h3>Quick Links</h3>
+               <a href="#hero">Home</a>
+               <a href="#about">About</a>
+               <a href="#academics">Academics</a>
+               <a href="#contact">Contact</a>
+            </div>
+         </div>
+         <div class="footer-bottom">
+            <p>&copy; 2026 Blue Berry Junior School. All Rights Reserved.</p>
+         </div>
+      </footer>
+   </div>
+</body>
+</html>
